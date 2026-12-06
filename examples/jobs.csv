@@ -1,0 +1,5 @@
+job_id,provider,device,start,end,shots,tasks,qpu_seconds,gates,qubits,useful,tag_team,tag_project
+j1,vendor-a,trapped-ion-1,2026-11-03T10:00:00Z,2026-11-03T10:20:00Z,1000,1,,120,11,true,chemistry,catalyst
+j2,vendor-b,superconducting-1,2026-11-04T09:00:00Z,2026-11-04T09:01:00Z,4000,1,,,27,false,finance,portfolio
+j3,vendor-c,runtime,2026-11-05T12:00:00Z,2026-11-05T12:05:00Z,20000,1,300,,127,true,finance,portfolio
+j4,vendor-b,superconducting-1,2026-11-06T15:00:00Z,2026-11-06T15:01:00Z,1000,3,,,27,false,,

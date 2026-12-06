@@ -1,0 +1,9 @@
+{
+  "_note": "PLACEHOLDER prices for illustration only. Replace with your contracted or published rates.",
+  "currency": "USD",
+  "devices": {
+    "vendor-a/trapped-ion-1": {"components": [{"unit": "task", "price": 0.30}, {"unit": "gateshot", "price": 0.0001}], "minimum": 1.0},
+    "vendor-b/superconducting-1": {"components": [{"unit": "task", "price": 0.30}, {"unit": "shot", "price": 0.001}]},
+    "vendor-c/runtime": {"components": [{"unit": "second", "price": 1.60}], "discount": 0.2}
+  }
+}
