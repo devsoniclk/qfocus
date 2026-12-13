@@ -15,6 +15,12 @@ Job logs are CSV or JSONL with `provider, device, start, end, shots, tasks, qpu_
 
 **The example rate card is a placeholder.** Use your contracted or published prices.
 
+## Install
+
+```bash
+pip install "git+https://github.com/devsoniclk/qfocus.git"
+```
+
 ## Why it matters
 
 Enterprise quantum programmes get judged on cost per useful result, not on shots. That number needs clean, comparable billing data across vendors first.
